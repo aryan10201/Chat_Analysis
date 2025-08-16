@@ -1,0 +1,40 @@
+# Elyx Life - Journey Visualization System - Minimal Environment
+# Copy this file to .env and modify as needed
+
+# =============================================================================
+# ESSENTIAL SETTINGS (Required to run the system)
+# =============================================================================
+
+# Database - SQLite for development (default)
+DATABASE_URL=sqlite:///./elyx_journey.db
+
+# Ollama settings (for local AI)
+OLLAMA_BASE_URL=http://localhost:11434
+DEFAULT_AI_MODEL=llama2
+
+# Application settings
+HOST=0.0.0.0
+PORT=8000
+DEBUG=true
+
+# CORS (for frontend communication)
+CORS_ORIGINS=["http://localhost:3000", "http://127.0.0.1:3000"]
+
+# =============================================================================
+# OPTIONAL SETTINGS (Can be left as defaults)
+# =============================================================================
+
+# AI generation parameters
+AI_TEMPERATURE=0.7
+AI_MAX_TOKENS=1000
+
+# Logging
+LOG_LEVEL=INFO
+
+# =============================================================================
+# NOTES
+# =============================================================================
+# 1. Make sure Ollama is running: ollama serve
+# 2. Pull the required model: ollama pull llama2
+# 3. The system will create the database automatically
+# 4. For production, change DEBUG=false and set a proper SECRET_KEY
